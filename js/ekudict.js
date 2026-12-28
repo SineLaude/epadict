@@ -13,7 +13,9 @@ const source_langs = {
 	B:	"Baltic",
 	T:	"Turkish",
 	A:	"Albanian",
-	Q:	"Basque",
+	E:	"Basque",
+    R:  "Romance",
+    RO: "Romani",
 	X:	"mixed"
 };
 
@@ -79,7 +81,7 @@ $(document).ready(function() {
 
 function loadDict(lang, history) {
 	language = lang;
-	Papa.parse("data/eku-" + language + ".csv", {
+	Papa.parse("data/epa-" + language + ".csv", {
 		download: true,
 		header: false,
 		skipEmptyLines: true,
@@ -182,7 +184,7 @@ function doSearch(history) {
 				results[1] = dictionary.filter(searchNat);
 		}
 
-		$(document).prop("title", query_raw + " – Ekumenski Dictionary");
+		$(document).prop("title", query_raw + " – Europanski Dictionary");
 
 		if(results[0].length > 0 || results[1].length > 0) {
 			$(".results_table tr:has(td)").remove();
@@ -206,7 +208,7 @@ function doSearch(history) {
 							if(r[2].length > 0) {
 								let origs = [];
 								r[2].split(",").forEach(function(o) {
-									origs.push(source_langs[o]);
+									origs.push(source_langs[o.trim()]);
 								});
 								origs_str = "Origin: " + origs.join(", ");
 							}
@@ -236,5 +238,5 @@ function doSearch(history) {
 		}
 	}
 	else
-		$(document).prop("title", "Ekumenski Dictionary");
+		$(document).prop("title", "Europanski Dictionary");
 }

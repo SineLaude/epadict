@@ -1,10 +1,10 @@
-# Ekumenski Dictionary
+# Europanski Dictionary
 
-This is a user-friendly interface for searching Ekumenski dictionary data.
+This is a user-friendly interface for searching Europanski dictionary data.
 
 ## Licensing
 
-The dictionary data (`data/eku-en.csv`) is used with permission from Michael Wirth, the creator of Ekumenski, and is not included under the MIT license of this repository.
+The dictionary data (`data/epa-en.csv`) is used with permission from Michael Wirth, the creator of Europanski, and is not included under the MIT license of this repository.
 
 ## Libraries Used
 
