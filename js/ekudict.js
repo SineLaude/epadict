@@ -220,7 +220,7 @@ function doSearch(history) {
 							if(origs_str.length > 0)
 								info[i] += " <i title=\"" + origs_str + "\" class=\"fa-solid fa-circle-info\"></i>";
 
-							info[i] += "<i title=\"Search for all words with root " + r[0] + "\" onclick=\"rootSearch('" + r[0] + "')\" class=\"info_button fa-solid fa-magnifying-glass-plus\"></i>";
+							//info[i] += "<i title=\"Search for all words with root " + r[0] + "\" onclick=\"rootSearch('" + r[0] + "')\" class=\"info_button fa-solid fa-magnifying-glass-plus\"></i>";
 							if(r[4] == "v." && r[1].search(" ") == -1)
 								info[i] += "<i title=\"Show verb conjugation for " + r[1] + "\" onclick=\"showConjugation(this, '" + r[1] + "')\" class=\"info_button conjugate_button fa-solid fa-table-columns\"></i>";
 
